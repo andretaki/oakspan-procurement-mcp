@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.andretaki/oakspan-procurement-mcp",
   "title": "Oakspan Supply Industrial MRO & LTL Procurement",
-  "description": "Search 214k+ industrial MRO SKUs, live UPS & LTL freight to any US ZIP, checkout links & RFQs.",
-  "version": "1.0.0",
+  "description": "214k+ MRO SKUs, live UPS/LTL freight, checkout/RFQ, plus EPA/NMFC/UN/dock calculators.",
+  "version": "1.1.0",
   "websiteUrl": "https://www.oakspansupply.com/developers/",
   "repository": {
     "url": "https://github.com/andretaki/oakspan-procurement-mcp",
