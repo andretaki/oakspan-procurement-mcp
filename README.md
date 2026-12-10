@@ -44,7 +44,7 @@ Add a Remote MCP Server / Custom Connector with:
 
 ---
 
-## Tools (11)
+## Tools (12)
 
 | Tool | Read-Only | What It Does |
 |---|---|---|
@@ -59,6 +59,7 @@ Add a Remote MCP Server / Custom Connector with:
 | `calculate_nmfc_freight_class` | Yes | Compute PCF density, NMFC 2026 13-tier freight class (Sub 1–13, Dockets 2025-1 through 2026-2), 48×40 pallet sizing, and parcel-vs-LTL thresholds. |
 | `decode_un_packaging` | Yes | Decode DOT 49 CFR 178.503 / 178.703 UN drum, jerrican, 4G box, and 31HA1 composite IBC markings. |
 | `size_dock_plate_or_board` | Yes | Size aluminum dock plates vs. curbed forklift dock boards (Vestil 3× / 4× capacity rules, height differential grade limits) and match live-priced Vestil SKUs. |
+| `select_cleanroom_wipes` | Yes | Match ISO 14644-1 Class 3–8 cleanrooms, USP 797 sterile suites, and ESD benches to particle limits, gowning checklists, Berkshire wipes, and TrippNT dispensers. |
 
 ### Resources (5) & Prompts (2)
 - **Resources:** `oakspan://policies/shipping`, `oakspan://policies/returns`, `oakspan://policies/terms`, `oakspan://policies/help`, `oakspan://catalog/categories`
