@@ -1,0 +1,8 @@
+# Smithery configuration for Oakspan Supply Industrial Procurement MCP (remote Streamable HTTP, no auth required)
+startCommand:
+  type: "http"
+  url: "https://www.oakspansupply.com/mcp/"
+configSchema:
+  type: "object"
+  properties: {}
+exampleConfig: {}
