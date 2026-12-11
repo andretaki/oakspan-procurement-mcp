@@ -1,4 +1,6 @@
 # Oakspan Supply — Public Industrial MRO & LTL Procurement MCP Server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-andretaki-oakspan-procurement-mcp-215479be/badge.svg)](https://www.tensorblock.co/mcp/servers/github-andretaki-oakspan-procurement-mcp-215479be)
+
 
 A free, unauthenticated remote **Model Context Protocol (MCP)** server for industrial MRO, material handling, labware, cleanroom, and safety procurement — with **real-time UPS parcel and multi-carrier LTL truck freight quoting** to any lower-48 US ZIP code.
 
