@@ -5,7 +5,7 @@ ENDPOINT="${MCP_ENDPOINT:-https://www.oakspansupply.com/mcp/}"
 CARD_URL="${MCP_CARD_URL:-https://www.oakspansupply.com/.well-known/mcp/server-card.json}"
 
 echo "1. Checking discovery card: $CARD_URL"
-curl -fsS "$CARD_URL" | python3 -c "import json,sys; d=json.load(sys.stdin); assert d['name']=='oakspan-supply-procurement' and len(d['tools'])==7; print('   OK:', d['title'], f'({len(d[\"tools\"])} tools)')"
+curl -fsS "$CARD_URL" | python3 -c "import json,sys; d=json.load(sys.stdin); assert d['name']=='oakspan-supply-procurement' and len(d['tools'])>=12; print('   OK:', d['title'], f'({len(d[\"tools\"])} tools)')"
 
 echo "2. Checking initialize: $ENDPOINT"
 curl -fsS -X POST "$ENDPOINT" \
@@ -17,7 +17,7 @@ echo "3. Checking tools/list"
 curl -fsS -X POST "$ENDPOINT" \
   -H 'Content-Type: application/json' \
   -d '{"jsonrpc":"2.0","id":2,"method":"tools/list"}' \
-  | python3 -c "import json,sys; d=json.load(sys.stdin); names=[t['name'] for t in d['result']['tools']]; assert len(names)==7; print('   OK:', ', '.join(names))"
+  | python3 -c "import json,sys; d=json.load(sys.stdin); names=[t['name'] for t in d['result']['tools']]; assert len(names)>=12; print('   OK:', ', '.join(names))"
 
 echo "4. Checking search_industrial_parts"
 curl -fsS -X POST "$ENDPOINT" \
