@@ -3,7 +3,7 @@
   "name": "io.github.andretaki/oakspan-procurement-mcp",
   "title": "Oakspan Supply Industrial MRO & LTL Procurement",
   "description": "214k+ MRO SKUs, live UPS/LTL freight, checkout/RFQ, plus EPA/NMFC/UN/dock/ISO tools.",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "websiteUrl": "https://www.oakspansupply.com/developers/",
   "repository": {
     "url": "https://github.com/andretaki/oakspan-procurement-mcp",
