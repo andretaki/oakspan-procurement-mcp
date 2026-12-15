@@ -1,10 +1,14 @@
 # Oakspan Supply — Public Industrial MRO & LTL Procurement MCP Server
 
-A free, unauthenticated remote **Model Context Protocol (MCP)** server (`v1.3.0`, **17 tools**) for industrial MRO, material handling, labware, cleanroom, and safety procurement — with **live UPS parcel and LTL truck freight quoting** to any lower-48 US ZIP code and **10 deterministic OSHA/ASME/CGA/EPA/DOT/NMFC/ISO engineering calculators**.
+[![Oakspan Supply MCP connector](https://glama.ai/mcp/connectors/io.github.andretaki/oakspan-procurement-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.andretaki/oakspan-procurement-mcp)
+
+A free, unauthenticated remote **Model Context Protocol (MCP)** server (`v1.4.0`, **19 tools**) for industrial MRO, material handling, labware, cleanroom, packaging, and safety procurement — with **live UPS parcel and LTL truck freight quoting** to any lower-48 US ZIP code and **12 deterministic OSHA/ASME/CGA/EPA/DOT/NMFC/ISO/AWWA engineering & packaging calculators**.
 
 - **Remote MCP Endpoint:** `https://www.oakspansupply.com/mcp/`
 - **Developer Docs:** `https://www.oakspansupply.com/developers/`
-- **Server Discovery Card:** `https://www.oakspansupply.com/.well-known/mcp/server-card.json`
+- **Server Discovery Card:** `https://www.oakspansupply.com/.well-known/mcp/server-card.json` (also `/.well-known/mcp.json`)
+- **Glama Connector & Inspector:** `https://glama.ai/mcp/connectors/io.github.andretaki/oakspan-procurement-mcp`
+- **Serverdex:** `https://serverdex.io/server/io-github-andretaki-oakspan-procurement-mcp`
 - **Transport:** Stateless Streamable HTTP (JSON-RPC 2.0, MCP `2025-06-18` / `2025-03-26` / `2024-11-05`)
 - **Auth:** None required (public, rate-limited)
 
@@ -14,7 +18,7 @@ A free, unauthenticated remote **Model Context Protocol (MCP)** server (`v1.3.0`
 
 Most industrial distributors hide prices behind B2B logins, strip manufacturer part numbers, block bots, and force buyers into multi-day email threads just to price LTL freight on a self-dumping hopper or spill pallet.
 
-Oakspan Supply's MCP server lets AI agents, engineers, EHS leads, lab managers, and procurement workflows run deterministic compliance/sizing calculations, search 214,000+ MRO SKUs, calculate **landed cost (merchandise + UPS parcel or LTL freight)**, and generate a **3-day locked-price Shopify payment link or formal RFQ** in a single conversation.
+Oakspan Supply's MCP server lets AI agents, engineers, EHS leads, lab managers, and procurement workflows run deterministic compliance/sizing calculations with live matching SKUs, search 214,000+ MRO SKUs, calculate **landed cost (merchandise + UPS parcel or LTL freight)**, and generate a **3-day locked-price Shopify payment link or formal RFQ** in a single conversation.
 
 ---
 
@@ -44,7 +48,7 @@ Add a Remote MCP Server / Custom Connector with:
 
 ---
 
-## Tools (17 — 15 Read-Only, 2 Action)
+## Tools (19 — 17 Read-Only, 2 Action)
 
 ### Procurement, Landed Freight & Guides (7)
 
@@ -58,7 +62,7 @@ Add a Remote MCP Server / Custom Connector with:
 | `get_technical_guide` | Yes | Look up Oakspan's primary-source technical sizing & compliance guides (fall protection, LOTO, welding gas, torque, 10,000 PSI hydraulics, drums, IBC tote valves, hoppers, dock plates, gloves, UN markings, wheel chocks). |
 | `get_store_policies` | Yes | Exact shipping, returns, ordering, tax-exemption, and terms-of-sale policies. |
 
-### Deterministic Engineering & Compliance Calculators (10)
+### Deterministic Engineering, Compliance & Packaging Tools (12)
 
 | Tool | Read-Only | What It Does |
 |---|---|---|
@@ -68,10 +72,12 @@ Add a Remote MCP Server / Custom Connector with:
 | `size_dock_plate_or_board` | Yes | Size aluminum dock plates vs. curbed forklift dock boards (OSHA 1910.26 / Vestil 3× & 4× capacity rules, height differential grade limits) and match live-priced Vestil SKUs. |
 | `select_cleanroom_wipes` | Yes | Match ISO 14644-1 Class 3–8 cleanrooms, USP 797 sterile suites, and ESD benches to particle limits, gowning checklists, Berkshire wipes, and TrippNT dispensers. |
 | `calculate_fall_clearance` | Yes | Compute minimum vertical fall clearance under OSHA 1910.140 / 1926.502 and ANSI/ASSP Z359.14-2021 (shock lanyards, Class 1 overhead SRLs, Class 2 leading-edge SRL-LEs). |
-| `calculate_torque_correction` | Yes | Compute crowfoot extension torque wrench dial settings, effective lever ratios, and ASME B107.300 square-drive sizing. |
+| `calculate_torque_correction` | Yes | Compute crowfoot extension torque wrench dial settings, effective lever ratios, ASME B107.300 square-drive sizing, and live matching torque wrench/crowfoot SKUs. |
 | `calculate_hydraulic_cylinder` | Yes | Size 10,000 PSI Enerpac-class hydraulic cylinders under ASME B30.1 (80% working load ceiling), operating PSI/bar, oil displacement, and 1.2× pump reservoir minimums. |
-| `build_loto_kit` | Yes | Build an OSHA 29 CFR 1910.147 / ANSI Z244.1 lockout/tagout padlock, 6-hole hasp, group lockbox, and danger tag BOM by trade (electricians auto-assigned dielectric padlocks) and keying scheme (KA/KD/MK). |
-| `select_welding_gas_equipment` | Yes | Match MIG, TIG, or oxy-fuel welding setups to CGA V-1 cylinder valve fittings (CGA-580, 540, 510, 320), hose grades, AWS wire/tungsten sizes, OSHA 1910.253 acetylene limits, and WP-series TIG torch ratings. |
+| `build_loto_kit` | Yes | Build an OSHA 29 CFR 1910.147 / ANSI Z244.1 lockout/tagout padlock, 6-hole hasp, group lockbox, and danger tag BOM with live matching Oakspan LOTO SKUs. |
+| `select_welding_gas_equipment` | Yes | Match MIG, TIG, or oxy-fuel welding setups to CGA V-1 cylinder valve fittings, hose grades, AWS wire/tungsten sizes, OSHA 1910.253 acetylene limits, WP-series TIG torches, and live matching Oakspan SKUs. |
+| `calculate_chemical_dosing` | Yes | Size water/wastewater chemical metering pumps (GPH, GPD, mL/min, lb/day active) via AWWA/WEF mass balance, 55-gal drum & 275-gal IBC tote runtime days, calibration columns, and wetted materials. |
+| `match_packaging_compatibility` | Yes | Match HDPE bottles, amber glass UN 4G kits, F-style cans, UN pails, jerricans, carboys, 55-gal drums, and IBC totes to exact neck finishes, closures, shipping cartons, spec sheets, and SVG blueprints. |
 
 ### Resources (5) & Prompts (2)
 - **Resources:** `oakspan://policies/shipping`, `oakspan://policies/returns`, `oakspan://policies/terms`, `oakspan://policies/help`, `oakspan://catalog/categories`
@@ -82,15 +88,15 @@ Add a Remote MCP Server / Custom Connector with:
 ## Quick `curl` Example
 
 ```bash
-# 1. List available tools (17)
+# 1. List available tools (19)
 curl -sS -X POST https://www.oakspansupply.com/mcp/ \
   -H 'Content-Type: application/json' \
   -d '{"jsonrpc":"2.0","id":1,"method":"tools/list"}' | jq '.result.tools[].name'
 
-# 2. Search for self-dumping hoppers
+# 2. Match 38-400 gallon HDPE bottle closures, cartons & SVG blueprints
 curl -sS -X POST https://www.oakspansupply.com/mcp/ \
   -H 'Content-Type: application/json' \
-  -d '{"jsonrpc":"2.0","id":2,"method":"tools/call","params":{"name":"search_industrial_parts","arguments":{"query":"self dumping hopper","limit":3}}}' | jq '.result.structuredContent'
+  -d '{"jsonrpc":"2.0","id":2,"method":"tools/call","params":{"name":"match_packaging_compatibility","arguments":{"query":"38-400"}}}' | jq '.result.structuredContent'
 
 # 3. Calculate landed LTL freight to Austin, TX (78758)
 curl -sS -X POST https://www.oakspansupply.com/mcp/ \
