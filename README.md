@@ -1,4 +1,6 @@
 # Oakspan Supply — Public Industrial MRO & LTL Procurement MCP Server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-andretaki-oakspan-procurement-mcp-215479be/badge.svg)](https://www.tensorblock.co/mcp/servers/github-andretaki-oakspan-procurement-mcp-215479be)
+
 
 [![Oakspan Supply MCP connector](https://glama.ai/mcp/connectors/io.github.andretaki/oakspan-procurement-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.andretaki/oakspan-procurement-mcp)
 
