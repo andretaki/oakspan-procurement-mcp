@@ -1,0 +1,34 @@
+{
+  "name": "@oakspansupply/mcp",
+  "version": "3.8.0",
+  "description": "Zero-dependency stdio proxy for Oakspan Supply's public Streamable HTTP Industrial & Lab Procurement MCP server (49 tools, 224k+ SKUs, BOM pricing, live UPS/LTL freight, Shopify checkout links & RFQs).",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "oakspan-mcp": "./bin/oakspan-mcp.mjs"
+  },
+  "files": [
+    "bin/oakspan-mcp.mjs",
+    "server.json",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "industrial-procurement",
+    "mro",
+    "laboratory-supplies",
+    "cleanroom",
+    "ltl-freight",
+    "bom-pricing",
+    "oakspan-supply"
+  ],
+  "homepage": "https://www.oakspansupply.com/developers/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/andretaki/oakspan-procurement-mcp.git"
+  }
+}
