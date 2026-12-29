@@ -1,5 +1,7 @@
 # Oakspan Supply — Public Industrial Procurement MCP Server
 
+[![Oakspan Supply MCP Server](https://glama.ai/mcp/servers/andretaki/oakspan-procurement-mcp/badges/score.svg)](https://glama.ai/mcp/servers/andretaki/oakspan-procurement-mcp) [![Oakspan Supply MCP Connector](https://glama.ai/mcp/connectors/io.github.andretaki/oakspan-procurement-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.andretaki/oakspan-procurement-mcp)
+
 **Endpoint:** `https://www.oakspansupply.com/mcp/`  
 **Direct JSON Part Lookup:** `GET https://www.oakspansupply.com/mcp/part/OKS-LBW-BP-4030.json`  
 **Developer Docs:** `https://www.oakspansupply.com/developers/`  
