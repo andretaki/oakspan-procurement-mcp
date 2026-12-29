@@ -1,7 +1,7 @@
 {
   "name": "@oakspansupply/mcp",
-  "version": "3.8.0",
-  "description": "Zero-dependency stdio proxy for Oakspan Supply's public Streamable HTTP Industrial & Lab Procurement MCP server (49 tools, 224k+ SKUs, BOM pricing, live UPS/LTL freight, Shopify checkout links & RFQs).",
+  "version": "3.9.0",
+  "description": "Zero-dependency stdio proxy for Oakspan Supply's public Streamable HTTP Industrial & Lab Procurement MCP server (55 tools, 224k+ SKUs, BOM pricing, live UPS/LTL freight, Catalog API, X12 & RFQs).",
   "type": "module",
   "license": "MIT",
   "bin": {

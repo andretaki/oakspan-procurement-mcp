@@ -7,13 +7,13 @@
 **Google A2A Agent Card:** `https://www.oakspansupply.com/.well-known/agent-card.json`  
 **Google UCP Manifest:** `https://www.oakspansupply.com/.well-known/ucp.json` (alias `/.well-known/ucp`)  
 **OpenAPI 3.1 Spec:** `https://www.oakspansupply.com/.well-known/openapi.json`  
-**Version:** `3.8.0`  
+**Version:** `3.9.0`  
 **Transport:** Stateless Streamable HTTP (JSON-RPC 2.0, MCP `2025-06-18` / `2025-03-26` / `2024-11-05`) or local stdio proxy (`npx -y @oakspansupply/mcp`)  
 **Authentication:** None required (rate-limited public endpoint)
 
 ## What It Exposes
 
-**49 tools (47 read-only, 2 action)**, **6 MCP resources**, and **2 prompts** backed by Oakspan Supply's live production pricing, UPS parcel, LTL freight, Shopify draft-order checkout stack, and 39 deterministic engineering, lab, compliance & packaging tools:
+**55 tools (53 read-only, 2 action)**, **6 MCP resources**, and **2 prompts** backed by Oakspan Supply's live production pricing, UPS parcel, LTL freight, Shopify draft-order checkout stack, Distribution Catalog API, primary freight benchmarks, and 39 deterministic engineering, lab, compliance & packaging tools:
 
 ### Procurement, BOM Pricing, Cross-Reference, Compliance & Guides (10)
 
@@ -123,7 +123,7 @@ curl -s https://www.oakspansupply.com/.well-known/ucp.json | jq .
 # 2. Lightweight REST JSON product lookup (no JSON-RPC needed)
 curl -s "https://www.oakspansupply.com/mcp/part/OKS-LBW-BP-4030.json" | jq .
 
-# 3. List all 49 MCP tools
+# 3. List all 55 MCP tools
 curl -s -X POST https://www.oakspansupply.com/mcp/ \
   -H 'Content-Type: application/json' \
   -d '{"jsonrpc":"2.0","id":1,"method":"tools/list"}' | jq '.result.tools[].name'

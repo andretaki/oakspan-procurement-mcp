@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.andretaki/oakspan-procurement-mcp",
   "title": "Oakspan Supply Industrial MRO & LTL Procurement",
-  "description": "224k+ industrial & lab SKUs, BOM pricing, live UPS/LTL freight, 39 sizing tools & Shopify checkout.",
-  "version": "3.8.0",
+  "description": "224k+ industrial & lab SKUs, BOM pricing, live UPS/LTL freight, 39 sizing tools, Catalog API & X12.",
+  "version": "3.9.0",
   "websiteUrl": "https://www.oakspansupply.com/developers/",
   "repository": {
     "url": "https://github.com/andretaki/oakspan-procurement-mcp",
